@@ -1,0 +1,179 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Chronos — Departures Across Time</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Marcellus&family=Space+Grotesk:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/static/css/base.css" />
+    <link rel="stylesheet" href="/static/css/consumer.css" />
+  </head>
+  <body>
+    <header class="nav">
+      <a href="/" class="wordmark">Chronos</a>
+      <nav class="nav-links">
+        <a href="/departures">Departures</a>
+        <a href="/how-it-works">How it works</a>
+        <a href="/chrono-band">The Band</a>
+        <a href="/book">Book</a>
+      </nav>
+    </header>
+    <main>
+
+      <section class="hero landing-hero">
+        <h1>Departures across time.<br />Return by supper.</h1>
+        <p class="hero-sub">
+          Founded by emptyn00b after humanity's first successful answer to the
+          biggest question there is, Chronos makes the past available for
+          curious people—not conquerors. Visit an age, learn from it, and leave
+          it exactly as you found it.
+        </p>
+
+        <div class="hero-cta">
+          <a href="/departures" class="btn btn-brass" >View the departure board</a>
+          <a href="/how-it-works" class="btn btn-ghost">How booking works</a>
+        </div>
+      </section>
+
+      <section class="signal-strip" aria-label="Chronos service highlights">
+        <div><strong>08</strong><span>open time windows</span></div>
+        <div><strong>100%</strong><span>escorted in-era</span></div>
+        <div><strong>0</strong><span>souvenirs from history</span></div>
+        <div><strong>∞</strong><span>reasons to be curious</span></div>
+      </section>
+
+      <section class="home-feature">
+        <div>
+
+          <h2>History is waiting at Gate 3.</h2>
+          <p>
+            From Michelangelo's Florence to a Cretaceous wetland, our escorted
+            itineraries turn the impossible into a beautifully managed day trip.
+          </p>
+        </div>
+        <a href="/book" class="btn btn-brass">Plan a trip →</a>
+      </section>
+
+      <section class="journey-section">
+
+        <div class="section-head split-head">
+          <div>
+
+            <h2>Small groups. Big centuries.</h2>
+          </div>
+          <p class="section-note">
+            Every itinerary is designed with historians, field naturalists, and
+            local-era specialists.
+          </p>
+
+        </div>
+
+        <div class="journey-grid">
+          <article class="journey-card ">
+            <h3>The living Renaissance</h3>
+            <p>
+              Follow a Florence conservator through workshops, markets, and the
+              piazza on the morning a masterpiece becomes public.
+            </p>
+            <a href="/departures">Explore Florence →</a>
+          </article>
+          <article class="journey-card">
+            <h3>Before there were roads</h3>
+            <p>
+              Stand behind a field shield at the edge of a Cretaceous wetland,
+              with a naturalist and a very respectful distance.
+            </p>
+            <a href="/departures">Explore deep time →</a>
+          </article>
+
+          <article class="journey-card">
+            <h3>Lessons with a horizon</h3>
+            <p>
+              Bring a seminar, school cohort, or research group to the source
+              material—then return with more questions than you left with.
+            </p>
+            <a href="/how-it-works">Plan a learning trip →</a>
+          </article>
+        </div>
+      </section>
+
+      <section class="education-feature">
+        <div>
+          <h2>There is no better textbook than standing in the margin.</h2>
+          <p>
+            Our educational departures are built around observation, not
+            intervention. Students receive a pre-departure dossier, an in-era
+            guide, and a post-return debrief with historians who help turn awe
+            into understanding.
+          </p>
+
+        </div>
+        <ul class="education-list">
+          <li><span>01</span>Small cohorts, one field guide</li>
+          <li><span>02</span>Curriculum-ready learning packs</li>
+          <li><span>03</span>Accessible, translated interpretation</li>
+        </ul>
+      </section>
+
+      <section class="safety-section">
+        <div class="safety-copy">
+          <h2>See everything.<br />Change nothing.</h2>
+          <p>
+            You will travel with a precise route, a trained guide, and a
+            wearable return anchor. If your path drifts from the approved
+            coordinates, the system pauses your journey and brings in the
+            specialists who keep every timeline intact.
+          </p>
+        </div>
+        <div class="safety-rules">
+          <div>
+
+            <span>01</span><strong>Observe</strong>
+            <p>Look closely. Listen longer.</p>
+          </div>
+
+          <div>
+            <span>02</span><strong>Belong briefly</strong>
+            <p>Wear the period, follow the guide.</p>
+          </div>
+
+          <div>
+            <span>03</span><strong>Leave lightly</strong>
+            <p>Take only memories and approved captures.</p>
+          </div>
+        </div>
+      </section>
+
+
+
+      <section class="stories">
+        <div class="section-head">
+          <h2>Recent travelers</h2>
+
+          <p class="section-note">Field notes from everywhen.</p>
+        </div>
+        <div id="testimonial-row" class="testimonial-row"></div>
+      </section>
+
+    </main>
+    <footer class="footer">
+      <div class="footer-top">
+        <span class="wordmark">Chronos</span>
+        <p>Licensed carrier, Etinuxia Temporal Commerce Board</p>
+      </div>
+      
+      <p class="footer-fine">
+        Unauthorized timeline alteration is a Class-A temporal offense. Fly
+        responsibly.
+      </p>
+
+      <p class="footer-copy">© {{.Year}} Chronos Temporal Travel</p>
+    </footer>
+    <script src="/static/js/consumer.js"></script>
+  </body>
+</html>

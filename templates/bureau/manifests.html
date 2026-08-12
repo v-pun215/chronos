@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Chronos // Manifests</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Marcellus&family=Space+Grotesk:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/static/bureau/bureau.css" />
+  </head>
+  <body class="bureau-app">
+    
+    <header class="bureau-topbar">
+      <a class="bureau-mark" href="/bureau/timeline"
+        ><span class="bureau-mark-dot"></span>Chronos <em>Chronowatch</em></a
+      >
+      <nav>
+        <a href="/bureau/timeline">Timeline</a><a href="/bureau/cases">Cases</a
+        ><a class="active" href="/bureau/manifests">Manifests</a>
+      </nav>
+      <div class="agent-stamp">
+        <form action="/bureau/logout" method="post">
+          <button type="submit">Sign out</button>
+        </form>
+      </div>
+    </header>
+
+    <main class="bureau-main">
+      <section class="page-intro">
+        <div>
+          <h1>Every traveler,<br /><i>every coordinate.</i></h1>
+        </div>
+        <p>
+          Licensed Chronos travel is monitored from departure to return. A clean
+          manifest means a clean century.
+        </p>
+      </section>
+
+      <section class="bureau-table-shell">
+        <div class="console-head">
+          <div>LIVE MANIFEST</div>
+          <span id="manifest-count">SYNCING</span>
+        </div>
+
+        <div class="bureau-table-scroll">
+          <table class="bureau-table">
+            <thead>
+              <tr>
+                <th>Confirmation</th>
+                <th>Traveler</th>
+                <th>Destination</th>
+                <th>Travel date</th>
+                <th>Party</th>
+                <th>Route review</th>
+              </tr>
+            </thead>
+            <tbody id="manifest-body"></tbody>
+          </table>
+
+        </div>
+      </section>
+
+    </main>
+    <script src="/static/bureau/manifests.js"></script>
+  </body>
+</html>

@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Chronos // Credential Gate</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Marcellus&family=Space+Grotesk:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    
+    <link rel="stylesheet" href="/static/bureau/bureau.css" />
+  </head>
+  <body class="bureau-login">
+
+    <main class="login-shell">
+      <div class="login-sigil" aria-hidden="true">
+        <span></span><span></span><span></span>
+      </div>
+      <h1>Chronowatch</h1>
+
+      <p class="login-copy">
+        Restricted operations network. Enter your authorized field credential to
+        access the timeline.
+      </p>
+
+      <form class="login-form" action="/bureau" method="post">
+        <label for="password">Field credential</label>
+        <input
+          id="password"
+          name="password"
+          type="password"
+          autocomplete="current-password"
+          required
+          autofocus
+        />
+
+        {{if .Error}}
+        <p class="login-error">{{.Error}}</p>
+
+        {{end}}
+        <button type="submit">Enter Chronowatch <span>→</span></button>
+      </form>
+
+      <p class="login-fine">
+        Unauthorized temporal access is subject to immediate stasis review.
+      </p>
+    </main>
+  </body>
+</html>

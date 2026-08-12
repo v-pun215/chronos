@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Departures — Chronos</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Marcellus&family=Space+Grotesk:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    
+    <link rel="stylesheet" href="/static/css/base.css" />
+    <link rel="stylesheet" href="/static/css/consumer.css" />
+  </head>
+  <body>
+
+    <header class="nav">
+      <a href="/" class="wordmark">Chronos</a>
+      <nav class="nav-links">
+        <a class="active" href="/departures">Departures</a>
+        <a href="/how-it-works">How it works</a>
+        <a href="/chrono-band">The Band</a>
+        <a href="/book">Book</a>
+      </nav>
+    </header>
+
+    <main>
+
+      <section class="page-hero">
+        <h1>The departure board</h1>
+
+        <p>
+          Choose a carefully contained window in history. Every fare includes
+          escort, translation, and a guaranteed route home.
+        </p>
+      </section>
+
+      <section class="board-section departures-page">
+        <div class="board" role="table" aria-label="Departure board">
+          <div class="board-row board-head">
+            <span>Destination</span><span>Era</span><span>Gate</span
+            ><span>Status</span><span>Fare</span>
+          </div>
+          <div id="board-body"></div>
+        </div>
+      </section>
+
+      <section class="departure-notes">
+
+        <article>
+          <h2>The details are part of the journey.</h2>
+          <p>
+            Your fare includes era-appropriate clothing, a trained field guide,
+            chrono-band fitting, translation, route insurance, and a return seat
+            reserved before you ever step through the gate.
+          </p>
+        </article>
+
+        <div class="departure-notes-list">
+          <div>
+            <span>01</span>
+            <p>Windows stay open for a strictly limited local duration.</p>
+          </div>
+          <div>
+            <span>02</span>
+            <p>Some eras have mobility, health, or age requirements.</p>
+          </div>
+
+          <div>
+            <span>03</span>
+            <p>Historical events are observed from approved safe positions.</p>
+          </div>
+        </div>
+      </section>
+      
+      <section class="booking-callout">
+        <div>
+          <h2>Reserve your place in the timeline.</h2>
+        </div>
+        <a href="/book" class="btn btn-brass">Book a flight →</a>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <p class="footer-copy">© {{.Year}} Chronos Temporal Travel</p>
+    </footer>
+
+    <script src="/static/js/consumer.js"></script>
+  </body>
+</html>

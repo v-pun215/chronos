@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Chronos // Timeline</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Marcellus&family=Space+Grotesk:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/static/bureau/bureau.css" />
+  </head>
+
+  <body class="bureau-app">
+    <header class="bureau-topbar">
+      <a class="bureau-mark" href="/bureau/timeline"
+        ><span class="bureau-mark-dot"></span>Chronos <em>Chronowatch</em></a
+      >
+      <nav>
+        <a class="active" href="/bureau/timeline">Timeline</a
+        ><a href="/bureau/cases">Cases</a
+        ><a href="/bureau/manifests">Manifests</a>
+      </nav>
+
+      <div class="agent-stamp">
+        <form action="/bureau/logout" method="post">
+          <button type="submit">Sign out</button>
+        </form>
+      </div>
+    </header>
+
+    <main class="bureau-main">
+      <section class="timeline-heading">
+        <div>
+          <h1>Timeline<br /><i>control.</i></h1>
+        </div>
+        <p>
+          Trace approved routes against the prime sequence. Review a divergence,
+          then prune it before the branch becomes permanent.
+        </p>
+      </section>
+
+      <section class="timeline-console">
+        <div class="console-head">
+          <div>TIMELINE BRANCHES</div>
+          <span id="branch-count">LOADING BRANCHES</span>
+        </div>
+        <div class="timeline-stage">
+          <svg
+            id="timeline-map"
+            viewBox="0 0 1200 360"
+            role="img"
+            aria-label="Timeline with diverging branches"
+          ></svg>
+        </div>
+
+        <div class="timeline-key">
+          <span><i class="key-prime"></i>Prime sequence</span
+          ><span><i class="key-branch"></i>Active divergence</span
+          ><span><i class="key-pruned"></i>Pruned branch</span>
+        </div>
+      </section>
+
+      <section
+        id="branch-picker"
+        class="branch-picker"
+        aria-label="Diverging timeline branches"
+      ></section>
+
+      <section class="branch-workbench">
+        <article id="branch-detail" class="branch-detail">
+          <p class="system-label">BRANCH INSPECTOR</p>
+          <h2>Select a divergence.</h2>
+          <p>
+            Each branch carries an event trace and an estimated causal load.
+            Review the record before initiating a prune.
+          </p>
+        </article>
+
+        <aside class="prune-panel">
+          <p class="system-label">CONTAINMENT ACTION</p>
+          <h2>Prune diverging branch</h2>
+          <p>
+            Pruning returns a contained branch to the prime sequence. This
+            action is logged and cannot be undone from this terminal.
+          </p>
+
+          <button id="prune-button" type="button" disabled>
+            Choose a branch first <span>↗</span>
+          </button>
+          
+          <p id="prune-result" class="action-result" aria-live="polite"></p>
+        </aside>
+      </section>
+    </main>
+    <script src="/static/bureau/timeline.js"></script>
+  </body>
+</html>

@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>The Band — Chronos</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Marcellus&family=Space+Grotesk:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="/static/css/base.css" />
+    <link rel="stylesheet" href="/static/css/consumer.css" />
+  </head>
+  <body>
+    <header class="nav">
+
+      <a href="/" class="wordmark">Chronos</a>
+      <nav class="nav-links">
+        <a href="/departures">Departures</a>
+        <a href="/how-it-works">How it works</a>
+        <a class="active" href="/chrono-band">The Band</a>
+        <a href="/book">Book</a>
+      </nav>
+    </header>
+
+    <main>
+
+      <section class="page-hero">
+        <h1>Worn from gate<br />to gate.</h1>
+
+        <p>
+          The chrono-band is your translator, guide, camera, and route home —
+          all in a piece of hardware small enough to forget you are wearing it.
+        </p>
+      </section>
+      <section class="band band-page">
+        <div class="band-copy">
+          <div class="section-head">
+            <h2>One quiet piece of impossible tech.</h2>
+            <p class="section-note">
+
+              Fitted at check-in. Returned after debrief.
+            </p>
+          </div>
+          
+          <ul class="band-features">
+            <li>
+              <h4>Live translation</h4>
+
+              <p>
+                Whatever's spoken around you, in your ear a half-second later.
+              </p>
+            </li>
+            <li>
+              <h4>Backstory, on request</h4>
+              <p>
+                Ask the air a question about who's in front of you. It usually
+                knows.
+              </p>
+            </li>
+            <li>
+              <h4>Holographic capture</h4>
+              <p>
+                Recall a moment in three dimensions later — no cameras, nothing
+                in-era to explain.
+              </p>
+            </li>
+          </ul>
+        </div>
+
+        <div class="band-figure">
+          <svg viewBox="0 0 240 240" width="240" height="240">
+            <circle
+              cx="120"
+              cy="120"
+              r="92"
+              fill="none"
+              stroke="var(--brass)"
+              stroke-width="1.5"
+              opacity=".5"
+            />
+            <circle
+              cx="120"
+              cy="120"
+              r="70"
+              fill="none"
+              stroke="var(--brass)"
+              opacity=".35"
+            />
+            <line
+              x1="120"
+              y1="120"
+              x2="120"
+              y2="62"
+              stroke="var(--brass-light)"
+              stroke-width="2.5"
+            />
+            <line
+              x1="120"
+              y1="120"
+              x2="158"
+              y2="140"
+              stroke="var(--parchment)"
+              stroke-width="2"
+            />
+            <circle cx="120" cy="120" r="4.5" fill="var(--brass-light)" />
+          </svg>
+        </div>
+        
+      </section>
+
+      <section class="band-detail-grid">
+        <article>
+
+          <span>Language</span>
+          <h3>Listen in your own words.</h3>
+          <p>
+            The band layers translation into your earpiece without turning a
+            living language into a museum label.
+          </p>
+        </article>
+
+        <article>
+          <span>Context</span>
+
+          <h3>Ask for the story behind the room.</h3>
+          <p>
+            A discreet contextual feed helps you understand people, customs, and
+            objects without prompting a single in-era question.
+          </p>
+        </article>
+
+        <article>
+          <span>Memory</span>
+          <h3>Capture the whole moment.</h3>
+          <p>
+            Approved holographic captures are stored outside the era, so you can
+            revisit a scene without introducing a camera to history.
+          </p>
+        </article>
+
+      </section>
+    </main>
+    <footer class="footer">
+
+      <p class="footer-copy">© {{.Year}} Chronos Temporal Travel</p>
+    </footer>
+  </body>
+</html>

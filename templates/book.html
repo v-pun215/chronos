@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Book a flight — Chronos</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Marcellus&family=Space+Grotesk:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/static/css/base.css" />
+    <link rel="stylesheet" href="/static/css/consumer.css" />
+  </head>
+  <body>
+    <header class="nav">
+      
+      <a href="/" class="wordmark">Chronos</a>
+      <nav class="nav-links">
+        <a href="/departures">Departures</a>
+        <a href="/how-it-works">How it works</a>
+        <a href="/chrono-band">The Band</a>
+        <a class="active" href="/book">Book</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="page-hero">
+        <h1>Book your window.</h1>
+
+        <p>
+          Tell us who is traveling and when. Our routing desk will review your
+          itinerary before we issue a final clearance.
+        </p>
+      </section>
+
+      <section class="booking-layout">
+        <form id="booking-form" class="booking-form">
+
+          <label
+            >Destination<select
+              name="destination_id"
+              id="destination-select"
+              required
+            >
+              <option value="">Loading departures…</option>
+            </select></label
+          ><label
+            >Lead traveler<input
+              name="traveler"
+              placeholder="Your full name"
+              required /></label
+          ><label
+            >Email<input
+              name="email"
+              type="email"
+              placeholder="you@example.com"
+              required
+          /></label>
+          <div class="form-row">
+            <label
+              >Travel date<input
+                name="travel_date"
+                type="date"
+                required /></label
+            ><label
+              >Travelers<input
+                name="travelers"
+                type="number"
+                min="1"
+                max="8"
+                value="1"
+                required
+            /></label>
+          </div>
+
+          <button class="btn btn-brass" type="submit">
+            Request clearance →
+          </button>
+
+          <p id="booking-result" class="booking-result" role="status"></p>
+        </form>
+
+        <aside class="booking-aside">
+          <h2>Your place is held while we check the route.</h2>
+          <p>
+            Most clearances arrive within one cycle. Your confirmation and
+            itinerary will appear in your reservation records immediately.
+          </p>
+        </aside>
+
+      </section>
+    </main>
+
+    <footer class="footer">
+      <p class="footer-copy">© {{.Year}} Chronos Temporal Travel</p>
+    </footer>
+    <script src="/static/js/booking.js"></script>
+  </body>
+</html>
