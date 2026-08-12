@@ -22,12 +22,13 @@ form.addEventListener("submit", async (event) => {
   if (payload.travel_date) {
     const [y, m, d] = payload.travel_date.split("-");
     payload.travel_date = `${d}/${m}/${y}`;
-    
   }
   try {
     const response = await fetch("/api/book", {
       method: "POST",
-      headers: { "Content-Type": "application/json" },
+      headers: { 
+        "Content-Type": "application/json" 
+      },
       body: JSON.stringify(payload),
     });
     const data = await response.json();
